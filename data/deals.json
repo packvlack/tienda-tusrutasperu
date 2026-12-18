@@ -692,5 +692,37 @@
     "notas": "ASIN confirmado por URL real amazon.com/dp/B08SBFDMR9 con título coincidente ('GSI Outdoors 75285 Infinity Backpacker Mug Black') en resultados de búsqueda del 17 dic 2026. Precio $14.95 según fuentes web (alwaysreadyhq/trailmapz, dato 29 nov 2026; lista del fabricante $14.95); precio exacto y envío a Perú pendientes de confirmar desde el celular de Paco. Taza ligera aislada de 17 fl oz / ~3.5 oz que se anida en botella de 32 oz. Sin foto (Amazon bloquea la extracción de imagen).",
     "precio": "$14.95",
     "precio_antes": null
+  },
+  {
+    "asin": "B0BSKTNK8H",
+    "categoria": "Calzado",
+    "fecha_verificado": "2026-12-18",
+    "historial": [
+      {
+        "fecha": "2026-12-18",
+        "precio": 89.95
+      }
+    ],
+    "imagen": null,
+    "nombre": "Kahtoola MICROspikes – Crampones de tracción para nieve y hielo",
+    "notas": "ASIN confirmado por URL real amazon.com/dp/B0BSKTNK8H con título coincidente ('Kahtoola MICROspikes Footwear Traction for Winter Trail Hiking & Ice Mountaineering') en resultados de búsqueda del 18 dic 2026. Precio $89.95 según fuentes web con precio Amazon al 17 dic 2026 (millennialhobbies, toolsandideas, ridehikeroam); precio exacto según talla y envío a Perú pendientes de confirmar desde el celular de Paco. 12 puntas de acero por pie para rutas con nieve/hielo tipo Raura y Rajuntay. Sin foto (Amazon bloquea la extracción de imagen).",
+    "precio": "$89.95",
+    "precio_antes": null
+  },
+  {
+    "asin": "B00ZX0ERE2",
+    "categoria": "Hidratación",
+    "fecha_verificado": "2026-12-18",
+    "historial": [
+      {
+        "fecha": "2026-12-18",
+        "precio": 14.95
+      }
+    ],
+    "imagen": null,
+    "nombre": "Platypus SoftBottle 1.0L – Botella flexible plegable (Waves)",
+    "notas": "ASIN confirmado por URL real amazon.com/dp/B00ZX0ERE2 con título coincidente ('Platypus SoftBottle Flexible Water Bottle with Closure Cap, Waves, 1.0-Liter') y ASIN declarado en la página, en resultados de búsqueda del 18 dic 2026. Precio $14.95 según fuentes web (goworldtravel guía navideña 2026; bugoutbagbuilder); precio exacto y envío a Perú pendientes de confirmar desde el celular de Paco. Botella de 1 L de ~34 g que se enrolla vacía; compatible con filtros de rosca 28 mm. Sin foto (Amazon bloquea la extracción de imagen).",
+    "precio": "$14.95",
+    "precio_antes": null
   }
 ]
