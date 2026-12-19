@@ -724,5 +724,37 @@
     "notas": "ASIN confirmado por URL real amazon.com/dp/B00ZX0ERE2 con título coincidente ('Platypus SoftBottle Flexible Water Bottle with Closure Cap, Waves, 1.0-Liter') y ASIN declarado en la página, en resultados de búsqueda del 18 dic 2026. Precio $14.95 según fuentes web (goworldtravel guía navideña 2026; bugoutbagbuilder); precio exacto y envío a Perú pendientes de confirmar desde el celular de Paco. Botella de 1 L de ~34 g que se enrolla vacía; compatible con filtros de rosca 28 mm. Sin foto (Amazon bloquea la extracción de imagen).",
     "precio": "$14.95",
     "precio_antes": null
+  },
+  {
+    "asin": "B07S6CPK13",
+    "categoria": "Hamacas",
+    "fecha_verificado": "2026-12-19",
+    "historial": [
+      {
+        "fecha": "2026-12-19",
+        "precio": 29.95
+      }
+    ],
+    "imagen": null,
+    "nombre": "ENO Atlas Suspension System – Cintas para hamaca (Black/Royal, par de 9 ft)",
+    "notas": "ASIN confirmado en resultados de búsqueda del 19 dic 2026 que atan el título 'ENO Atlas Suspension System' al ASIN B07S6CPK13. Precio $29.95 según fuentes web con precio Amazon actualizado el 18 dic 2026 (en stock) y precio de lista del fabricante $29.95; precio exacto y envío a Perú pendientes de confirmar desde el celular de Paco. Par de cintas de 9 ft, 30 puntos de ajuste, capacidad 400 lb, ~9 oz; complemento de la ENO DoubleNest de la tienda, que no incluye cintas. Sin foto (Amazon bloquea la extracción de imagen).",
+    "precio": "$29.95",
+    "precio_antes": null
+  },
+  {
+    "asin": "B01E3EHRVS",
+    "categoria": "Hamacas",
+    "fecha_verificado": "2026-12-19",
+    "historial": [
+      {
+        "fecha": "2026-12-19",
+        "precio": 27.91
+      }
+    ],
+    "imagen": null,
+    "nombre": "Wise Owl Outfitters Camping Hammock Single – Hamaca con cintas incluidas (Navy & Light Blue)",
+    "notas": "ASIN confirmado por URL real amazon.com/dp/B01E3EHRVS con título coincidente en resultados de búsqueda del 19 dic 2026; variante Single Navy & Light Blue. Precio $27.91 según fuente web que ata ese precio a este ASIN exacto (revisado 18 nov 2026); fuentes frescas del 19 dic muestran la variante Single desde $25.91, así que el precio exacto según color y el envío a Perú quedan pendientes de confirmar desde el celular de Paco. Incluye cintas de árbol y mosquetones; alternativa económica a la ENO DoubleNest. Sin foto (Amazon bloquea la extracción de imagen).",
+    "precio": "$27.91",
+    "precio_antes": null
   }
 ]
