@@ -1076,5 +1076,37 @@
     "notas": "ASIN confirmado por URL real amazon.com/dp/B001BVHZHS con título coincidente ('Showa Atlas 370 Garden Club Gloves. Assorted Colors - 4 Pack. Size Medium') en resultados de búsqueda del 29 dic 2026. Precio $16.45 en Amazon según africatouroperators (precio al 27 dic 2026, -13% sobre $18.85) y 10bestpicked (19 dic 2026); el precio exacto y el envío a Perú quedan pendientes de confirmar desde el celular de Paco (Amazon bloqueó el acceso directo 403 y el navegador en vivo quedó en la pantalla contra agentes de IA). OJO: este ASIN es el pack de 4 pares talla Medium; otras tallas van en listados separados. Palma de nitrilo sin látex sobre forro de nailon sin costuras, agarre y destreza para armar carpa, cocinar y manipular equipo en ruta; refuerza Guantes. Sin foto (Amazon bloquea la extracción de imagen).",
     "precio": "$16.45",
     "precio_antes": "$18.85"
+  },
+  {
+    "asin": "B0842S9YHP",
+    "categoria": "Carpas",
+    "fecha_verificado": "2026-12-30",
+    "historial": [
+      {
+        "fecha": "2026-12-30",
+        "precio": 189.99
+      }
+    ],
+    "imagen": null,
+    "nombre": "ALPS Mountaineering Lynx 4-Person Tent – Carpa 3 estaciones para 4 personas, 2 puertas y 2 vestíbulos (Gray/Navy)",
+    "notas": "ASIN confirmado por URL real amazon.com/dp/B0842S9YHP con título coincidente ('ALPS Mountaineering Lynx 4-Person Backpacking and Camping Tent') en resultados de búsqueda del 30 dic 2026. Precio $189.99 en Amazon según tactec (precio al 29 dic 2026) y campchap (en stock, antes $249.99); el precio exacto y el envío a Perú quedan pendientes de confirmar desde el celular de Paco (Amazon bloqueó el acceso directo 403). Carpa autoportante de 2 varillas de aluminio 7000, 2 puertas y 2 vestíbulos, piso 102 x 90 in, altura 52 in, fly 75D 1500 mm y piso 75D 2000 mm con costuras selladas, ~7 lb 9 oz total; refuerza Carpas, categoría con poca cobertura. Sin foto (Amazon bloquea la extracción de imagen).",
+    "precio": "$189.99",
+    "precio_antes": "$249.99"
+  },
+  {
+    "asin": "B0H61KHJ1X",
+    "categoria": "Energía",
+    "fecha_verificado": "2026-12-30",
+    "historial": [
+      {
+        "fecha": "2026-12-30",
+        "precio": 83.95
+      }
+    ],
+    "imagen": null,
+    "nombre": "Nitecore NB10000 Gen4 Ultralight Power Bank 10000 mAh – Batería externa ultraligera IPX7, doble USB-C 22.5W",
+    "notas": "ASIN confirmado por URL real amazon.com/dp/B0H61KHJ1X con título coincidente ('Nitecore NB10000 Gen4 Ultralight Waterproof') en resultados de búsqueda del 30 dic 2026. Precio $83.95 en Amazon según millennialhobbies y techfloe (precio al 29 dic 2026, en stock según powerbankprice); el precio exacto y el envío a Perú quedan pendientes de confirmar desde el celular de Paco (Amazon bloqueó el acceso directo 403; batería de litio con posible restricción de envío a Perú). 10000 mAh / 39 Wh, ~143 g, carcasa de fibra de carbono, IPX7, dos puertos USB-C de hasta 22.5W y carga pass-through; opción ultraligera premium frente al Anker y al FLEXTAIL de la tienda. Sin foto (Amazon bloquea la extracción de imagen).",
+    "precio": "$83.95",
+    "precio_antes": null
   }
 ]
